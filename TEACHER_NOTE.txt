@@ -1,0 +1,7 @@
+TEACHER COPY. examples/ holds one tested upgrade for each menu choice (A to D): the answer to the Final mission in the group class.
+Run one from this folder:  python examples/upgrade_a_only_people.py   (they read labels.json and detector.onnx from here).
+Do not hand these to students: they write the upgrade themselves. Show an answer only after they have tried.
+live_detect.py in THIS folder is the finished program (the answer to TODO 1 to 5). The student's file is the starter in the Boilerplate zip.
+extras/ lets you reproduce the numbers in the lesson (box counts on a sample photo). From this folder run:
+    python extras/detect_photo.py extras/photos/parking_lot.jpg      (prints every box and saves result.jpg)
+Change MIN_SCORE at the top of extras/detect_photo.py to 0.2, 0.5, 0.8 or 0.9 and count the lines.
